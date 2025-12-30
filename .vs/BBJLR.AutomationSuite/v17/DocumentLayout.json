@@ -1,0 +1,57 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\BBHari_2401_00012\\Projects\\Client\\Polestar\\C# WPF\\ExcelValidator\\BBJLR.AutomationSuite\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{113BCD92-6281-4720-B56F-0AA6E5704E10}|BBJLR.AutomationSuite.UI\\BBJLR.AutomationSuite.UI.csproj|c:\\bbhari_2401_00012\\projects\\client\\polestar\\c# wpf\\excelvalidator\\bbjlr.automationsuite\\bbjlr.automationsuite.ui\\resources\\python\\automationdesk_pid_runner.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{113BCD92-6281-4720-B56F-0AA6E5704E10}|BBJLR.AutomationSuite.UI\\BBJLR.AutomationSuite.UI.csproj|solutionrelative:bbjlr.automationsuite.ui\\resources\\python\\automationdesk_pid_runner.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{113BCD92-6281-4720-B56F-0AA6E5704E10}|BBJLR.AutomationSuite.UI\\BBJLR.AutomationSuite.UI.csproj|c:\\bbhari_2401_00012\\projects\\client\\polestar\\c# wpf\\excelvalidator\\bbjlr.automationsuite\\bbjlr.automationsuite.ui\\views\\testrunnerview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{113BCD92-6281-4720-B56F-0AA6E5704E10}|BBJLR.AutomationSuite.UI\\BBJLR.AutomationSuite.UI.csproj|solutionrelative:bbjlr.automationsuite.ui\\views\\testrunnerview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "automationdesk_pid_runner.py",
+              "DocumentMoniker": "C:\\BBHari_2401_00012\\Projects\\Client\\Polestar\\C# WPF\\ExcelValidator\\BBJLR.AutomationSuite\\BBJLR.AutomationSuite.UI\\Resources\\Python\\automationdesk_pid_runner.py",
+              "RelativeDocumentMoniker": "BBJLR.AutomationSuite.UI\\Resources\\Python\\automationdesk_pid_runner.py",
+              "ToolTip": "C:\\BBHari_2401_00012\\Projects\\Client\\Polestar\\C# WPF\\ExcelValidator\\BBJLR.AutomationSuite\\BBJLR.AutomationSuite.UI\\Resources\\Python\\automationdesk_pid_runner.py",
+              "RelativeToolTip": "BBJLR.AutomationSuite.UI\\Resources\\Python\\automationdesk_pid_runner.py",
+              "ViewState": "AgIAACUFAAAAAAAAAADwvzwFAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-12-30T06:03:05.053Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TestRunnerView.xaml",
+              "DocumentMoniker": "C:\\BBHari_2401_00012\\Projects\\Client\\Polestar\\C# WPF\\ExcelValidator\\BBJLR.AutomationSuite\\BBJLR.AutomationSuite.UI\\Views\\TestRunnerView.xaml",
+              "RelativeDocumentMoniker": "BBJLR.AutomationSuite.UI\\Views\\TestRunnerView.xaml",
+              "ToolTip": "C:\\BBHari_2401_00012\\Projects\\Client\\Polestar\\C# WPF\\ExcelValidator\\BBJLR.AutomationSuite\\BBJLR.AutomationSuite.UI\\Views\\TestRunnerView.xaml",
+              "RelativeToolTip": "BBJLR.AutomationSuite.UI\\Views\\TestRunnerView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-30T06:01:44.563Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

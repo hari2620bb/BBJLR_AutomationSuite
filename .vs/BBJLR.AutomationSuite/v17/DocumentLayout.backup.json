@@ -1,0 +1,56 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\BBHari_2401_00012\\Projects\\Client\\Polestar\\C# WPF\\ExcelValidator\\BBJLR.AutomationSuite\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{113BCD92-6281-4720-B56F-0AA6E5704E10}|BBJLR.AutomationSuite.UI\\BBJLR.AutomationSuite.UI.csproj|c:\\bbhari_2401_00012\\projects\\client\\polestar\\c# wpf\\excelvalidator\\bbjlr.automationsuite\\bbjlr.automationsuite.ui\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{113BCD92-6281-4720-B56F-0AA6E5704E10}|BBJLR.AutomationSuite.UI\\BBJLR.AutomationSuite.UI.csproj|solutionrelative:bbjlr.automationsuite.ui\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{113BCD92-6281-4720-B56F-0AA6E5704E10}|BBJLR.AutomationSuite.UI\\BBJLR.AutomationSuite.UI.csproj|c:\\bbhari_2401_00012\\projects\\client\\polestar\\c# wpf\\excelvalidator\\bbjlr.automationsuite\\bbjlr.automationsuite.ui\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{113BCD92-6281-4720-B56F-0AA6E5704E10}|BBJLR.AutomationSuite.UI\\BBJLR.AutomationSuite.UI.csproj|solutionrelative:bbjlr.automationsuite.ui\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\BBHari_2401_00012\\Projects\\Client\\Polestar\\C# WPF\\ExcelValidator\\BBJLR.AutomationSuite\\BBJLR.AutomationSuite.UI\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "BBJLR.AutomationSuite.UI\\MainWindow.xaml",
+              "ToolTip": "C:\\BBHari_2401_00012\\Projects\\Client\\Polestar\\C# WPF\\ExcelValidator\\BBJLR.AutomationSuite\\BBJLR.AutomationSuite.UI\\MainWindow.xaml",
+              "RelativeToolTip": "BBJLR.AutomationSuite.UI\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-11T08:27:49.784Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\BBHari_2401_00012\\Projects\\Client\\Polestar\\C# WPF\\ExcelValidator\\BBJLR.AutomationSuite\\BBJLR.AutomationSuite.UI\\App.xaml",
+              "RelativeDocumentMoniker": "BBJLR.AutomationSuite.UI\\App.xaml",
+              "ToolTip": "C:\\BBHari_2401_00012\\Projects\\Client\\Polestar\\C# WPF\\ExcelValidator\\BBJLR.AutomationSuite\\BBJLR.AutomationSuite.UI\\App.xaml",
+              "RelativeToolTip": "BBJLR.AutomationSuite.UI\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-11T08:27:06.058Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
